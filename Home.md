@@ -1,0 +1,1 @@
+https://tomasz-wisniewski.github.io/webpack-deploy/#/
